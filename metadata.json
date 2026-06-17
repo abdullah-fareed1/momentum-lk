@@ -1,0 +1,6 @@
+{
+  "name": "Momentum",
+  "description": "Momentum is a modern task management, reminder, and habit platform with calendar views, recurring events, categories, and browser notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
